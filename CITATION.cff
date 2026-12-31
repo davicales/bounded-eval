@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use bounded-eval in research or evaluation pipelines, please cite it as below."
+title: "bounded-eval: Model-Agnostic Bounded Iterative Evaluation and Repair Framework"
+type: software
+authors:
+  - family-names: "Nguyen"
+    given-names: "Hieu"
+    orcid: "https://orcid.org/0009-0002-1370-0658"
+version: "0.1.0"
+date-released: "2027-01-01"
+license: "MIT"
+keywords:
+  - ai-evaluation
+  - bounded-repair-loop
+  - self-correction
+  - llm-as-a-judge
+  - fail-closed
+  - audit-trail

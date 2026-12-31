@@ -1,0 +1,34 @@
+{
+  "name": "multimodal_qa_4layer",
+  "version": "1.0",
+  "criteria": [
+    {
+      "id": "fidelity",
+      "description": "Adherence to the prompt, task spec, or storyboard.",
+      "weight": 0.30,
+      "blocking": true,
+      "min_score": 0.60
+    },
+    {
+      "id": "integrity",
+      "description": "Structural/anatomy correctness and absence of severe artifacts.",
+      "weight": 0.30,
+      "blocking": true,
+      "min_score": 0.60
+    },
+    {
+      "id": "sync",
+      "description": "Temporal, subtitle, or audio-visual synchronization.",
+      "weight": 0.20,
+      "blocking": false,
+      "min_score": 0.0
+    },
+    {
+      "id": "quality",
+      "description": "Clarity, legibility, and overall presentation quality.",
+      "weight": 0.20,
+      "blocking": false,
+      "min_score": 0.0
+    }
+  ]
+}
