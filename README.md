@@ -1,8 +1,6 @@
 # bounded-eval
 
-Zero-dependency Python library (MIT) for running bounded iterative evaluation and repair loops with explicit stopping conditions and JSONL audit trails.
-
-Built to stop wasted retries when automated evaluators stall, regress, hit budget caps, or fail verification.
+Small Python library (no dependencies, MIT) for eval-and-repair loops that know when to stop: max rounds, no improvement, score drop, budget hit, or failed check. Every step is logged to JSONL.
 
 ## Features
 - **Pure standard library (`>=3.10`):** CPU-only, offline-ready, zero external runtime dependencies.
