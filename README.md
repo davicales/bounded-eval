@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/davicales/bounded-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/davicales/bounded-eval/actions/workflows/ci.yml)
 
-Small Python library (no dependencies, MIT) for eval-and-repair loops that know when to stop: max rounds, no improvement, score drop, budget hit, or failed check. Every step is logged to JSONL.
+Small Python library (no dependencies, MIT) for eval-and-repair loops with explicit stopping criteria: max rounds, no improvement, score drop, budget exhaustion, or a failed check. Every step is logged to JSONL.
 
 ## Example Output (`regression_stop`)
 ```bash
